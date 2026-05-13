@@ -61,7 +61,7 @@ Cache APIs
   -Maven
 
   #Steps
-   git clone https://github.com/your-actual-username/pokedex.git
+   git clone https://github.com/mitalikenjale/pokedex.git
    
   cd pokedex
   mvn spring-boot:run
